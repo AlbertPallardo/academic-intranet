@@ -10,4 +10,5 @@ public class AcademicIntranetApplication {
 		SpringApplication.run(AcademicIntranetApplication.class, args);
 	}
 
+
 }
